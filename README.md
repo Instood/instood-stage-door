@@ -117,3 +117,9 @@ Shops can publish rules for assistants in one small file, using the open
 - Security: please follow our [vulnerability disclosure policy](https://instood.com/vulnerability-disclosure). Don't
   report a security problem in a public issue.
 - Privacy: <https://instood.com/privacy>
+
+## Licence
+
+The documentation here is licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/)
+(CC BY 4.0): you may reuse it, including commercially, if you credit Instood and say what you changed. It gives no rights
+to the Instood or Stage Door names or logos, or to the Instood service. See [LICENSE](LICENSE).
